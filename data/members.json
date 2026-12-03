@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T21:09:14Z",
+  "fetched_at": "2026-12-03T02:21:39Z",
   "members": [
     {
       "asn": 42,
@@ -30,7 +30,7 @@
         "ratio": "Balanced",
         "prefixes4": 600,
         "prefixes6": 600,
-        "ix_count": 336,
+        "ix_count": 337,
         "fac_count": 56,
         "policy": "Open"
       }
@@ -229,7 +229,7 @@
         "ratio": "Balanced",
         "prefixes4": 1,
         "prefixes6": 1,
-        "ix_count": 325,
+        "ix_count": 326,
         "fac_count": 5,
         "policy": "Open"
       }
@@ -1049,7 +1049,7 @@
         "ratio": "Mostly Outbound",
         "prefixes4": 80000,
         "prefixes6": 30000,
-        "ix_count": 357,
+        "ix_count": 358,
         "fac_count": 223,
         "policy": "Open"
       }
@@ -1874,7 +1874,7 @@
         "prefixes4": 100,
         "prefixes6": 100,
         "ix_count": 217,
-        "fac_count": 142,
+        "fac_count": 143,
         "policy": "Selective"
       }
     },
@@ -4047,7 +4047,7 @@
     {
       "asn": 212513,
       "name": "OSNET TELEKOM",
-      "website": "https://osnet.net",
+      "website": "https://magictransit.net/mstat",
       "policy": null,
       "first_seen": "2026-11-18T13:12:29Z",
       "is_rs_peer": true,
@@ -4062,9 +4062,9 @@
         "scope": "Europe",
         "traffic": "1-5Tbps",
         "ratio": "Balanced",
-        "prefixes4": 300,
-        "prefixes6": 300,
-        "ix_count": 5,
+        "prefixes4": 20,
+        "prefixes6": 100,
+        "ix_count": 8,
         "fac_count": 24,
         "policy": "Open"
       }
