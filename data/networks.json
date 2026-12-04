@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T02:21:38Z",
+  "fetched_at": "2026-12-04T04:19:42Z",
   "networks": [
     {
       "asn": 42,
@@ -193,7 +193,7 @@
       "prefixes4": 210000,
       "prefixes6": 180000,
       "ix_count": 336,
-      "fac_count": 343,
+      "fac_count": 344,
       "policy": "Open"
     },
     {
@@ -1679,21 +1679,6 @@
       "prefixes6": 100,
       "ix_count": 1,
       "fac_count": 1,
-      "policy": "Open"
-    },
-    {
-      "asn": 212513,
-      "name": "OSNET TELEKOM",
-      "aka": "AS208806",
-      "website": "https://magictransit.net/mstat",
-      "type": "Network Services",
-      "scope": "Europe",
-      "traffic": "1-5Tbps",
-      "ratio": "Balanced",
-      "prefixes4": 20,
-      "prefixes6": 100,
-      "ix_count": 8,
-      "fac_count": 24,
       "policy": "Open"
     },
     {
