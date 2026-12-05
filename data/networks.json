@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T04:19:42Z",
+  "fetched_at": "2026-12-05T11:59:45Z",
   "networks": [
     {
       "asn": 42,
@@ -432,7 +432,7 @@
       "ratio": "Mostly Outbound",
       "prefixes4": 80000,
       "prefixes6": 30000,
-      "ix_count": 358,
+      "ix_count": 357,
       "fac_count": 223,
       "policy": "Open"
     },
@@ -582,7 +582,7 @@
       "ratio": "Heavy Outbound",
       "prefixes4": 20000,
       "prefixes6": 6000,
-      "ix_count": 256,
+      "ix_count": 257,
       "fac_count": 226,
       "policy": "Open"
     },
@@ -1287,7 +1287,7 @@
       "ratio": "Heavy Outbound",
       "prefixes4": 1000,
       "prefixes6": 1000,
-      "ix_count": 153,
+      "ix_count": 154,
       "fac_count": 111,
       "policy": "Selective"
     },
