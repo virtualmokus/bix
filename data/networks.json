@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T16:48:08Z",
+  "fetched_at": "2026-12-10T18:16:09Z",
   "networks": [
     {
       "asn": 42,
@@ -12,7 +12,7 @@
       "ratio": "Balanced",
       "prefixes4": 600,
       "prefixes6": 600,
-      "ix_count": 336,
+      "ix_count": 337,
       "fac_count": 56,
       "policy": "Open"
     },
@@ -87,7 +87,7 @@
       "ratio": "Balanced",
       "prefixes4": 1,
       "prefixes6": 1,
-      "ix_count": 325,
+      "ix_count": 326,
       "fac_count": 5,
       "policy": "Open"
     },
