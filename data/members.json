@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T18:16:10Z",
+  "fetched_at": "2026-12-11T19:38:10Z",
   "members": [
     {
       "asn": 42,
@@ -37,25 +37,16 @@
     },
     {
       "asn": 1955,
-      "name": "Pro-M (NIIF)",
-      "website": "https://www.pro-m.hu",
-      "policy": "Open/Free",
+      "name": "Hungarian NREN",
+      "website": "https://www.pro-m.hu/",
+      "policy": null,
       "first_seen": "2020-11-19T08:07:47Z",
       "is_rs_peer": true,
       "ipv6": "2001:7f8:35::1955:1",
       "sources": [
-        "bix",
         "peeringdb"
       ],
-      "ports": [
-        {
-          "node": "VH",
-          "ipv4": "193.188.137.13",
-          "bandwidth_mbps": 100000,
-          "note": null,
-          "graph_id": "e9b7c64657c49b3e7a66ae1125a5ee37"
-        }
-      ],
+      "ports": [],
       "network": {
         "aka": "NIIF Insitiute, NIIFI",
         "type": "Educational/Research",
@@ -1049,7 +1040,7 @@
         "ratio": "Mostly Outbound",
         "prefixes4": 80000,
         "prefixes6": 30000,
-        "ix_count": 357,
+        "ix_count": 358,
         "fac_count": 223,
         "policy": "Open"
       }
