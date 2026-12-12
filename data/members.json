@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T19:38:10Z",
+  "fetched_at": "2026-12-12T18:17:17Z",
   "members": [
     {
       "asn": 42,
@@ -90,7 +90,7 @@
         "prefixes4": 150,
         "prefixes6": 100,
         "ix_count": 49,
-        "fac_count": 29,
+        "fac_count": 30,
         "policy": "Open"
       }
     },
