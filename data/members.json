@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T17:48:22Z",
+  "fetched_at": "2026-12-14T19:20:55Z",
   "members": [
     {
       "asn": 42,
@@ -279,7 +279,7 @@
         "ratio": "Mostly Inbound",
         "prefixes4": 20000,
         "prefixes6": 2000,
-        "ix_count": 59,
+        "ix_count": 60,
         "fac_count": 141,
         "policy": "Restrictive"
       }
@@ -1465,6 +1465,31 @@
         "ix_count": 1,
         "fac_count": 2,
         "policy": "Open"
+      }
+    },
+    {
+      "asn": 23764,
+      "name": "CTGNet",
+      "website": "https://www.chinatelecomglobal.com/",
+      "policy": null,
+      "first_seen": "2020-01-17T14:01:28Z",
+      "is_rs_peer": true,
+      "ipv6": "2001:7f8:35::2:3764:1",
+      "sources": [
+        "peeringdb"
+      ],
+      "ports": [],
+      "network": {
+        "aka": "CTGNet",
+        "type": "NSP",
+        "scope": "Global",
+        "traffic": null,
+        "ratio": "Balanced",
+        "prefixes4": 50000,
+        "prefixes6": 5000,
+        "ix_count": 42,
+        "fac_count": 23,
+        "policy": "Selective"
       }
     },
     {
