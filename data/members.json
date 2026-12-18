@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:54:21Z",
+  "fetched_at": "2026-12-18T09:39:12Z",
   "members": [
     {
       "asn": 42,
@@ -488,8 +488,8 @@
         "ratio": "Mostly Outbound",
         "prefixes4": 2000,
         "prefixes6": 500,
-        "ix_count": 207,
-        "fac_count": 166,
+        "ix_count": 206,
+        "fac_count": 164,
         "policy": "Selective"
       }
     },
@@ -931,7 +931,7 @@
     },
     {
       "asn": 12303,
-      "name": "ISZT",
+      "name": "ISZT Nonprofit Kft",
       "website": "http://www.iszt.hu",
       "policy": "Open/Free",
       "first_seen": "2026-02-06T10:11:34Z",
@@ -2633,9 +2633,9 @@
     },
     {
       "asn": 44901,
-      "name": "S3 Company Ltd.",
-      "website": "https://s3c.bg/",
-      "policy": "Open/Free",
+      "name": "",
+      "website": "https://belcloud.net/",
+      "policy": "",
       "first_seen": null,
       "is_rs_peer": false,
       "ipv6": null,
@@ -3053,7 +3053,7 @@
         "ratio": "Heavy Outbound",
         "prefixes4": 1000,
         "prefixes6": 1000,
-        "ix_count": 154,
+        "ix_count": 155,
         "fac_count": 111,
         "policy": "Selective"
       }

@@ -1,6 +1,17 @@
 {
-  "fetched_at": "2026-12-17T09:54:19Z",
+  "fetched_at": "2026-12-18T09:39:10Z",
   "ports": [
+    {
+      "member": "",
+      "website": null,
+      "asn": 44901,
+      "policy": "",
+      "node": "VH",
+      "ipv4": "193.188.137.109",
+      "bandwidth_mbps": 1000,
+      "note": "1Gbps on 10G",
+      "graph_id": "c788b3c087af7a532d932ba108f8ed50"
+    },
     {
       "member": "3C Telecom",
       "website": "http://www.3ctelecom.hu",
@@ -453,7 +464,7 @@
       "graph_id": "a154728d19b9933aded41b149e358975"
     },
     {
-      "member": "ISZT",
+      "member": "ISZT Nonprofit Kft",
       "website": "http://www.iszt.hu",
       "asn": 12303,
       "policy": "Open/Free",
@@ -464,7 +475,7 @@
       "graph_id": "a1e6436c17804297cf6ea13fcb06fcf6"
     },
     {
-      "member": "ISZT",
+      "member": "ISZT Nonprofit Kft",
       "website": "http://www.iszt.hu",
       "asn": 12303,
       "policy": "Open/Free",
@@ -475,7 +486,7 @@
       "graph_id": "f7d3e1b81bfb8a43b675962bd91dc52a"
     },
     {
-      "member": "ISZT",
+      "member": "ISZT Nonprofit Kft",
       "website": "http://www.iszt.hu",
       "asn": 12303,
       "policy": "Open/Free",
@@ -1133,17 +1144,6 @@
       "bandwidth_mbps": 10000,
       "note": "4Gbps on 10G",
       "graph_id": "68c1c2d0c2f69b0c8a8778c33424abdb"
-    },
-    {
-      "member": "S3 Company Ltd.",
-      "website": "https://s3c.bg/",
-      "asn": 44901,
-      "policy": "Open/Free",
-      "node": "VH",
-      "ipv4": "193.188.137.109",
-      "bandwidth_mbps": 1000,
-      "note": "1Gbps on 10G",
-      "graph_id": "c788b3c087af7a532d932ba108f8ed50"
     },
     {
       "member": "SAT-TRAKT",
