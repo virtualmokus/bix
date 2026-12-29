@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T11:35:29Z",
+  "fetched_at": "2026-12-29T11:01:28Z",
   "ports": [
     {
       "member": "",
@@ -33,17 +33,6 @@
       "bandwidth_mbps": 1000,
       "note": "1Gbps on 10G",
       "graph_id": "42d3fbefd870f8fb15b18b03c73f797f"
-    },
-    {
-      "member": "42NET",
-      "website": "https://42netmedia.com/",
-      "asn": 62051,
-      "policy": "Open/Free",
-      "node": "VH",
-      "ipv4": "193.188.137.84",
-      "bandwidth_mbps": 1000,
-      "note": null,
-      "graph_id": "554bcc7d4e980619c8eaeeeeae6773cd"
     },
     {
       "member": "A1 Telekom Austria AG",

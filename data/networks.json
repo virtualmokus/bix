@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T11:35:31Z",
+  "fetched_at": "2026-12-29T11:01:29Z",
   "networks": [
     {
       "asn": 42,
@@ -641,7 +641,7 @@
       "traffic": null,
       "ratio": "Balanced",
       "prefixes4": 50000,
-      "prefixes6": 5000,
+      "prefixes6": 10000,
       "ix_count": 42,
       "fac_count": 23,
       "policy": "Selective"
@@ -657,7 +657,7 @@
       "ratio": "Heavy Outbound",
       "prefixes4": 200,
       "prefixes6": 0,
-      "ix_count": 55,
+      "ix_count": 56,
       "fac_count": 37,
       "policy": "Open"
     },
