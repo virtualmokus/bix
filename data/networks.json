@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T11:01:29Z",
+  "fetched_at": "2026-12-30T10:47:48Z",
   "networks": [
     {
       "asn": 42,
@@ -1124,21 +1124,6 @@
       "prefixes6": 100000,
       "ix_count": 7,
       "fac_count": 27,
-      "policy": "Open"
-    },
-    {
-      "asn": 44901,
-      "name": "BelCloud Ltd.",
-      "aka": null,
-      "website": "https://belcloud.net/",
-      "type": "Content",
-      "scope": "Europe",
-      "traffic": "1-5Tbps",
-      "ratio": "Mostly Outbound",
-      "prefixes4": 5000,
-      "prefixes6": 300,
-      "ix_count": 13,
-      "fac_count": 1,
       "policy": "Open"
     },
     {

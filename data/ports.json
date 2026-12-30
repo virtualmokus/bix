@@ -1,17 +1,6 @@
 {
-  "fetched_at": "2026-12-29T11:01:28Z",
+  "fetched_at": "2026-12-30T10:47:47Z",
   "ports": [
-    {
-      "member": "",
-      "website": null,
-      "asn": 44901,
-      "policy": "",
-      "node": "VH",
-      "ipv4": "193.188.137.109",
-      "bandwidth_mbps": 1000,
-      "note": "1Gbps on 10G",
-      "graph_id": "c788b3c087af7a532d932ba108f8ed50"
-    },
     {
       "member": "3C Telecom",
       "website": "http://www.3ctelecom.hu",
